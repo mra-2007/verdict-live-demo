@@ -1,9 +1,12 @@
+import math
+
+
 def average(xs):
     return sum(xs) / len(xs)
 
 
-def total(prices, coupon_code=None):
+def total(prices, code=None):
     value = sum(prices)
-    if coupon_code == "TEN" and value >= 50:
+    if code == "TEN" and value >= 50:
         value = value * 0.9
-    return round(value, 2)
+    return math.floor(value * 100) / 100

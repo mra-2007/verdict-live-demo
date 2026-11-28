@@ -10,4 +10,8 @@ def test_total_plain():
 
 
 def test_total_coupon():
-    assert total([60], coupon_code="TEN") == 54.0
+    assert total([60], code="TEN") == 54.0
+
+
+def test_total_two_items():
+    assert total([1, 2]) == 3
